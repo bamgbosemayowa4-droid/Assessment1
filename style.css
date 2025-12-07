@@ -1,0 +1,141 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background-color: #ffcc00;
+    color: #333;
+    padding: 50px;
+    text-align: center;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.img {
+    border: 2px solid #333;
+    border-radius: 10px;
+}
+
+.images img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+.main-image {
+    text-align: center;
+}
+.main-image h3 {
+    margin-top: 10px;
+    font-size: 1.2em;
+}
+.prepdetails {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(212, 8, 8, 0.1);
+}
+.prepdetails h2 {
+    color: #ff6600;
+}
+.prepdetails p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.Ingredients {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(212, 8, 8, 0.1);
+}
+.Ingredients h2 {
+    color: #d3661d;
+}
+.Ingredients ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+.Ingredients li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+.Instructions{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(6, 139, 216, 0.1);
+}
+
+.Instructions h2{
+    color: #0a74da;
+}
+.Instructions ol {
+    padding-left: 20px;
+}
+.Instructions li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.Tip{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(34, 139, 34, 0.1);
+}
+.Tip h2{
+    color: #228b22;
+}
+.Tip ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+.Tip li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.nutrition{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(139, 0, 139, 0.1);
+}
+.nutrition h2{
+    color: #8b008b;
+}
+.nutrition ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+.nutrition li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+.nutrition li:nth-child(odd) {
+    background-color: #f9f9f9;
+    padding: 5px;
+    border-radius: 5px;
+}
+.nutrition li:nth-child(even) {
+    background-color: #e9e9e9;
+    padding: 5px;
+    border-radius: 5px;
+}
+.nutrition li b {
+    color: #d2691e;
+}
+
